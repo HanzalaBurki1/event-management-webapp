@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <title>Event Horizon</title>
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="header-inner">
+            <div class="header-logo">
+                <i class="fa-solid fa-calendar-star"></i>
+                <span>Event Horizon</span>
+            </div>
+            <p class="header-sub">Manage. Create. Celebrate.</p>
+        </div>
+    </header>
+
+    <main class="main-wrap">
+
+        <section class="add-section">
+            <div class="section-label">
+                <i class="fa-solid fa-plus-circle"></i>
+                New Event
+            </div>
+            <div class="add-card">
+                <div class="add-row">
+                    <div class="field">
+                        <label for="event-name-input">Event name</label>
+                        <input class="js-event-name" id="event-name-input" type="text" placeholder="e.g. Team standup">
+                    </div>
+                    <div class="field">
+                        <label for="event-date-input">Date</label>
+                        <input class="js-event-date" id="event-date-input" type="date">
+                    </div>
+                </div>
+                <div class="field">
+                    <label for="event-description-input">Description</label>
+                    <textarea class="js-event-textarea" id="event-description-input" placeholder="What's this event about?"></textarea>
+                </div>
+                <p class="error-message-generator"></p>
+                <button type="button" class="add-event-button">
+                    <i class="fa-solid fa-plus"></i> Add event
+                </button>
+            </div>
+        </section>
+
+        <div class="search-bar-wrap">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <input class="search-input" type="text" placeholder="Search events by name…">
+        </div>
+
+        <section class="events-section">
+            <div class="section-label upcoming-label">
+                <span class="dot dot-purple"></span>
+                Upcoming Events
+            </div>
+            <div class="event-box-shower cards-grid"></div>
+        </section>
+
+        <section class="events-section past-section">
+            <div class="section-label past-label">
+                <span class="dot dot-slate"></span>
+                Past Events
+            </div>
+            <div class="paste-event-box cards-grid"></div>
+        </section>
+
+    </main>
+
+    <footer>
+        <span>&copy; <span class="year"></span> Hanzala Khan. All rights reserved.</span>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
